@@ -29,6 +29,13 @@ code, build, test or deployment. This repository is **public**.
   text. Don't convert the whole file as part of another change.
 - UK English spelling.
 
+## Readability
+
+- Make code explain itself: choose function, variable and type names that say what a thing does and why it exists, so a reader understands the intent without a comment.
+- When a block needs explaining, prefer renaming it or extracting a well-named function over adding a comment.
+- Write a comment only for the "why" a name cannot carry: a workaround, a non-obvious constraint, or a link to a ticket or issue.
+- Do not write comments that restate what the code does.
+
 ## Workflow
 
 - Check the result in GitHub's rendered preview (or any Markdown preview) and click each link in the link bar.
